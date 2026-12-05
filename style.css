@@ -1,0 +1,27 @@
+p {
+    color:#121212;
+}
+
+.result {
+    float: left;
+    margin: 0;
+    padding: 10px 16px;
+}
+
+resultsDivs {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+.hidden {
+    display: none;
+}
+
+#submit {
+    color: #121212;
+}
+
+#list {
+    margin: 0px;
+}
