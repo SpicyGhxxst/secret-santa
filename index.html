@@ -2,19 +2,25 @@
 <html>
     <script src="script.js" defer></script>
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     <header>
         <h1 id="title">Secret Santa Generator</h1>
         <hr>
     </header>
     <body>
-        <div>
+        <div id="main">
             <p>Enter names separated by spaces:</p>
-            <form id="formOne">
-                <input type="text" id="list" placeholder="Bob Joey Allison">
-                <button type="submit" id="submit">Submit</button>
-            </form>
+            <div id="formDiv">
+                <form id="formOne">
+                    <input type="text" id="list" placeholder="Bob Joey Allison">
+                    <button type="submit" id="submit">Submit</button>
+                </form>
+            </div>
+            
+            <div id="div1" class="resultsDivs"></div>
+            <div id="div2" class="resultsDivs"></div>
         </div>
-        <div id="div1" class="resultsDivs"></div>
-        <div id="div2" class="resultsDivs"></div>
     </body>
 </html>

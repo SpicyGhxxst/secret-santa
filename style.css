@@ -1,5 +1,24 @@
-p {
-    color:#121212;
+html {
+    background-color: #F5F0E6;
+    color: #344e41;
+}
+
+#title {
+    font-family: 'Fraunces', serif;
+    font-optical-sizing: auto;
+    font-weight: 1000;
+    font-style:normal;
+    font-variation-settings:
+        "SOFT" 1,
+        "WONK" 0;
+    text-align: center;
+}
+
+body {
+    font-family: 'Space Mono', monospace;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    
 }
 
 .result {
@@ -8,20 +27,59 @@ p {
     padding: 10px 16px;
 }
 
-resultsDivs {
+#formDiv {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#resultsDivs {
     display: flex;
     justify-content: space-evenly;
+    align-items: center;
 
+}
+
+.div1 {
+    padding: 10px 10px 10px 10px;
+}
+
+#main {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    flex-direction: column;
 }
 
 .hidden {
     display: none;
 }
 
-#submit {
-    color: #121212;
-}
-
 #list {
     margin: 0px;
+    font-family: 'Space Mono', monospace;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    background-color: #F5F0E6;
+    color: #344e41;
+    border: 2px #344e41 solid;
+    border-radius: 5px;
+}
+
+hr {
+    border: 2px solid #344e41;
+    border-radius: 8px;
+    margin: 0 10px 0 10px;
+}
+
+button {
+    background-color: #344e41;
+    color: #F5F0E6;
+    border: 2px #324c3e solid;
+    border-radius: 5px;
+    font-family: 'Space Mono', monospace;
+    font-optical-sizing: auto;
+    font-weight: 100;
+    flex: 1;
+    margin: 20px 10px;
 }
